@@ -1,3 +1,7 @@
+---
+import Header from '../components/common/Header.astro';
+import '../styles/global.css'
+---
 <!doctype html>
 <html lang="en">
 	<head>
@@ -9,6 +13,7 @@
 		<title>Astro Basics</title>
 	</head>
 	<body>
+		<Header />
 		<slot />
 	</body>
 </html>
@@ -19,5 +24,6 @@
 		margin: 0;
 		width: 100%;
 		height: 100%;
+		background-color: black;
 	}
 </style>

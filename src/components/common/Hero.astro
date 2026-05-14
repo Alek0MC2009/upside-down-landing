@@ -1,0 +1,50 @@
+---
+// src/components/common/Hero.astro
+import Letter from "../icons/Letter.astro";
+---
+
+<main class="text-white text-center mt-16 px-4 font-8bit">
+  <!-- Logo provisional -->
+  <div class="mb-12">
+    <div class="text-6xl md:text-8xl font-bold">
+      <span class="text-white">UPSIDE</span>
+      <span class="text-blue-500">DOWN</span>
+    </div>
+    <p class="text-xs text-gray-600 mt-2">
+      (logo en desarrollo, mi novia aun no lo hace) <br />
+      (ni le conté que lo haga)
+    </p>
+  </div>
+
+  <!-- Sección principal -->
+  <div class="space-y-6">
+    <h2 class="text-2xl md:text-3xl font-bold text-gray-300">
+      JUEGO DISPONIBLE EN
+    </h2>
+
+    <div class="flex flex-col items-center gap-2">
+      <p class="text-xl text-yellow-400">Un tiempo...</p>
+      <p class="text-sm text-gray-500 max-w-md mx-auto">
+        Los desarrolladores también queremos vivir
+        <br />
+        espero que lo entendáis :)
+      </p>
+    </div>
+
+    <!-- Botón de newsletter (sin JS) -->
+    <div class="flex justify-center mt-6">
+      <a
+        href="/newsletter"
+        class="flex items-center gap-2 px-4 sm:px-6 bg-gray-800 hover:bg-gray-700 rounded-lg text-xs sm:text-sm transition-colors duration-200"
+      >
+        <img
+          src="/icons/news/Letter.svg"
+          alt="Letter"
+          class="w-4 h-4 sm:w-5 sm:h-5 shrink-0"
+        />
+        <span class="hidden sm:inline">Suscribirme a novedades</span>
+        <span class="sm:hidden">Suscribirme</span>
+      </a>
+    </div>
+  </div>
+</main>
